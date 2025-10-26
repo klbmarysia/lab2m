@@ -2,19 +2,29 @@
 //
 
 #include <iostream>
-
+#include <stdio.h>
+using namespace std;
+    
 int main()
 {
-    std::cout << "Hello World!\n";
+    int n;
+    int i = 0;
+    int m = 0;
+    cout << "podaj wartosc n " << endl;
+    cin >> n;
+    if (n == 0) {
+        cout << "nie można dzielić przez zero bro" << endl;
+    }
+    for (i = 0; i <= 100; i++) 
+    {
+        if (i % n == 0) {
+            m = m + 1;
+        }
+
+    }
+    cout << "Dla " << n << "jest" << m << endl;
+
+
+    
 }
 
-// Uruchomienie programu: Ctrl + F5 lub menu Debugowanie > Uruchom bez debugowania
-// Debugowanie programu: F5 lub menu Debugowanie > Rozpocznij debugowanie
-
-// Porady dotyczące rozpoczynania pracy:
-//   1. Użyj okna Eksploratora rozwiązań, aby dodać pliki i zarządzać nimi
-//   2. Użyj okna programu Team Explorer, aby nawiązać połączenie z kontrolą źródła
-//   3. Użyj okna Dane wyjściowe, aby sprawdzić dane wyjściowe kompilacji i inne komunikaty
-//   4. Użyj okna Lista błędów, aby zobaczyć błędy
-//   5. Wybierz pozycję Projekt > Dodaj nowy element, aby utworzyć nowe pliki kodu, lub wybierz pozycję Projekt > Dodaj istniejący element, aby dodać istniejące pliku kodu do projektu
-//   6. Aby w przyszłości ponownie otworzyć ten projekt, przejdź do pozycji Plik > Otwórz > Projekt i wybierz plik sln
